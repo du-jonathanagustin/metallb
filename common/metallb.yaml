@@ -28,7 +28,7 @@ component:
             - .metallb.frr-k8s.frrk8s.image
             - .metallb.frr-k8s.frrk8s.frr.image
             - .metallb.frr-k8s.crds
-      serverSideApply: "false"
+      serverSideApply: "true"
     - name: addresspools
       local:
         path: ../charts/addresspools
