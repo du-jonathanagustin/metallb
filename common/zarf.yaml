@@ -12,7 +12,7 @@ components:
     required: true
     charts:
       - name: metallb
-        serverSideApply: "false"
+        serverSideApply: "true"
         namespace: metallb-system
         url: https://metallb.github.io/metallb
         version: 0.16.2
