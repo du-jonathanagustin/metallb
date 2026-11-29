@@ -8,12 +8,12 @@ metadata:
   description: Test backend exposed via the istio passthrough gateway, used to validate the MetalLB passthrough address pool end-to-end
   version: dev
 components:
-- name: passthrough-test
-  charts:
   - name: passthrough-test
-    local:
-      path: ./chart
-    namespace: passthrough-test
-  images:
-  - name: nginxinc/nginx-unprivileged:1.31.7-alpine
-    source: registry
+    charts:
+      - name: passthrough-test
+        local:
+          path: ./chart
+        namespace: passthrough-test
+    images:
+      - name: nginxinc/nginx-unprivileged:1.31.7-alpine
+        source: registry
