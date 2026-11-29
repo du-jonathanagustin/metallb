@@ -18,5 +18,10 @@ jobs:
       packages: read # Allows reading the content of the repository's packages.
       id-token: write # Allows authentication to Chainguard via OIDC.
       pull-requests: write # Allows writing the scan results comment to the pull request.
-    uses: defenseunicorns/uds-common/.github/workflows/callable-scan.yaml@807de6f4efca9f51ee5e8d3e466d5f089c9eaab8 # v1.34.1
+    uses: du-jonathanagustin/uds-common/.github/workflows/callable-scan.yaml@1103cd854778e0daf910a94631a2555413a4f400
     secrets: inherit # Inherits all secrets from the parent workflow.
+    with:
+      dockerComposeVersion: 5.7.0
+      grypeVersion: v0.121.2
+      # Parser fix under review at defenseunicorns/uds-pk#156.
+      udsPkSourceRevision: 5f02ce34df99da05fd43efd4e8acf714f73a0dd3
