@@ -51,7 +51,7 @@ components:
       - name: metallb
         valuesFiles:
           - path: ./values/registry1-values.yaml
-        serverSideApply: "false"
+        serverSideApply: "true"
     images:
       - name: registry1.dso.mil/ironbank/opensource/metallb/controller:v0.16.2
         source: registry
@@ -67,7 +67,7 @@ components:
       - name: metallb
         valuesFiles:
           - path: ./values/unicorn-values.yaml
-        serverSideApply: "false"
+        serverSideApply: "true"
     images:
       - name: cgr.dev/defenseunicorns.com/metallb-controller:v0.16.2
         source: registry
